@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iti02LnYp9ixINmG2KjYsdin2LMg2KrZgyDigJQg2YHYp9mG2YjYsyDZhdmG2YrYsSI+CiAgPCEtLSDYo9i02LnYqSDYp9mE2YbZiNixOiDZhtis2YXYqSDYq9mF2KfZhtmK2Kkg2K7ZhNmBINin2YTYtNi52KfYsdiMINix2YXYsiDYp9mG2KrYtNin2LEg2LbZiNihINin2YTZhtio2LHYp9izIC0tPgogIDxwYXRoIGZpbGw9IiNEOTk2MjYiIGQ9Ik02MC4wIDMuMCBMNzcuNiAxNy41IEwxMDAuMyAxOS43IEwxMDIuNSA0Mi40IEwxMTcuMCA2MC4wIEwxMDIuNSA3Ny42IEwxMDAuMyAxMDAuMyBMNzcuNiAxMDIuNSBMNjAuMCAxMTcuMCBMNDIuNCAxMDIuNSBMMTkuNyAxMDAuMyBMMTcuNSA3Ny42IEwzLjAgNjAuMCBMMTcuNSA0Mi40IEwxOS43IDE5LjcgTDQyLjQgMTcuNSBaIi8+CiAgPCEtLSDZgtix2LUg2KfZhNi02LnYp9ixIC0tPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjQxIiBmaWxsPSIjMDczOTJBIi8+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNDEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0YyQjYzRCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSIzNi41IiBmaWxsPSJub25lIiBzdHJva2U9IiNGMkI2M0QiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4zNSIvPgogIDwhLS0g2KfZhNmB2KfZhtmI2LM6INin2YTZhtio2LHYp9izINmH2Ygg2KfZhNmF2LXYqNin2K0g2KfZhNmF2YbZitixIC0tPgogIDxnPgogICAgPCEtLSDYrdmE2YLYqSDYp9mE2KrYudmE2YrZgiAtLT4KICAgIDxjaXJjbGUgY3g9IjYwIiBjeT0iMjkiIHI9IjMuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjJCNjNEIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPCEtLSDYqtin2Kwg2KfZhNmB2KfZhtmI2LMgLS0+CiAgICA8cGF0aCBkPSJNNDUgNDAgTDc1IDQwIEw2OC41IDMzIEw1MS41IDMzIFoiIGZpbGw9IiNGMkI2M0QiLz4KICAgIDwhLS0g2KzYs9mFINin2YTZgdin2YbZiNizINin2YTYstis2KfYrNmKIC0tPgogICAgPHBhdGggZD0iTTQzLjUgNDAgTDc2LjUgNDAgTDcyLjUgNzEgTDQ3LjUgNzEgWiIgZmlsbD0iIzBENEEzNiIgc3Ryb2tlPSIjRjJCNjNEIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgPCEtLSDZgdmI2KfYtdmEINin2YTYstis2KfYrCAtLT4KICAgIDxwYXRoIGQ9Ik01MiA0MC41IEw1NC41IDcwLjUgTTY4IDQwLjUgTDY1LjUgNzAuNSIgc3Ryb2tlPSIjRjJCNjNEIiBzdHJva2Utd2lkdGg9IjEuNCIgb3BhY2l0eT0iMC41NSIvPgogICAgPCEtLSDZh9in2YTYqSDYp9mE2LbZiNihIC0tPgogICAgPGNpcmNsZSBjeD0iNjAiIGN5PSI1NiIgcj0iMTMuNSIgZmlsbD0iI0YyQjYzRCIgb3BhY2l0eT0iMC4yMiIvPgogICAgPCEtLSDZhNmH2Kgg2KfZhNmG2YjYsTog2YLZhNioINin2YTYtNi52KfYsSAtLT4KICAgIDxwYXRoIGQ9Ik02MCA0NC41IEM2NS4yIDUxLjUgNjcuOCA1NS4yIDY3LjggNTkuNiBBNy44IDcuOCAwIDEgMSA1Mi4yIDU5LjYgQzUyLjIgNTUuMiA1NC44IDUxLjUgNjAgNDQuNSBaIiBmaWxsPSIjRjU5RTBCIi8+CiAgICA8cGF0aCBkPSJNNjAgNTIuNSBDNjIuOCA1Ni4yIDY0IDU4LjIgNjQgNjAuNiBBNCA0IDAgMSAxIDU2IDYwLjYgQzU2IDU4LjIgNTcuMiA1Ni4yIDYwIDUyLjUgWiIgZmlsbD0iI0ZERTY4QSIvPgogICAgPCEtLSDZgtin2LnYr9ipINin2YTZgdin2YbZiNizIC0tPgogICAgPHBhdGggZD0iTTQ3LjUgNzEgTDcyLjUgNzEgTDY4IDc4LjUgTDUyIDc4LjUgWiIgZmlsbD0iI0YyQjYzRCIvPgogICAgPCEtLSDYrdio2Kkg2K7Yqtin2YXZitipIC0tPgogICAgPHBhdGggZD0iTTYwIDgxIEw2My41IDg1LjUgTDYwIDkwIEw1Ni41IDg1LjUgWiIgZmlsbD0iI0YyQjYzRCIvPgogICAgPCEtLSDYtNi52KfYudin2YYg2KzYp9mG2KjZitin2YYgLS0+CiAgICA8cGF0aCBkPSJNMjkgNTYgTDM1IDU2IE04NSA1NiBMOTEgNTYiIHN0cm9rZT0iI0YyQjYzRCIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwvZz4KPC9zdmc+Cg==" type="image/svg+xml" />
+    <title>نبراس تك — عرض التسليم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      * { box-sizing: border-box; }
+      :root {
+        --bg: #f4f7f4;
+        --surface: #ffffff;
+        --surface-2: #eaf1ec;
+        --ink: #122019;
+        --ink-soft: #44564d;
+        --line: #d8e2da;
+        --brand: #0c7a58;
+        --brand-deep: #084c38;
+        --brand-soft: #e2f2ea;
+        --gold: #c07f10;
+        --gold-soft: #fdf0d7;
+        --danger: #b3402e;
+        --danger-soft: #fbe9e4;
+        --shadow: 0 10px 30px rgba(10, 50, 38, .08);
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b120e;
+          --surface: #131c16;
+          --surface-2: #1a261e;
+          --ink: #e9f2ec;
+          --ink-soft: #a7bab0;
+          --line: #26352b;
+          --brand: #2fbf94;
+          --brand-deep: #7fe3c3;
+          --brand-soft: #14352a;
+          --gold: #e5a83b;
+          --gold-soft: #3a2c10;
+          --danger: #e07a63;
+          --danger-soft: #3a201a;
+          --shadow: 0 10px 30px rgba(0,0,0,.35);
+          color-scheme: dark;
+        }
+      }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+        line-height: 1.75;
+        font-size: 16.5px;
+      }
+      h1, h2, h3, .display { font-family: "Cairo", "IBM Plex Sans Arabic", sans-serif; line-height: 1.35; margin: 0; }
+      p { margin: 0; }
+      a { color: var(--brand); }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--brand-deep);
+        color: #eef7f1;
+        padding: 56px 0 64px;
+        position: relative;
+        overflow: hidden;
+      }
+      @media (prefers-color-scheme: dark) { .hero { background: #0e2a20; } }
+      .hero::after {
+        content: ""; position: absolute; inset-inline-end: -140px; top: -140px;
+        width: 420px; height: 420px; border-radius: 50%;
+        border: 64px solid rgba(255,255,255,.05);
+      }
+      .hero .wrap { position: relative; z-index: 1; }
+      .hero-top { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 26px; }
+      .chip {
+        display: inline-flex; align-items: center; gap: 7px;
+        background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22);
+        color: #eef7f1; border-radius: 999px; padding: 5px 14px; font-size: 13.5px; font-weight: 600;
+      }
+      .chip.gold { background: var(--gold); border-color: var(--gold); color: #221a05; }
+      .hero h1 { font-size: clamp(34px, 6vw, 54px); font-weight: 900; max-width: 16em; }
+      .hero h1 .accent { color: #f2b63d; }
+      .hero .lede { margin-top: 16px; font-size: clamp(16px, 2.4vw, 19px); color: #cfe4d8; max-width: 44em; }
+      .hero-stats { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+      .stat {
+        background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16);
+        border-radius: 14px; padding: 14px 20px; min-width: 150px;
+      }
+      .stat b { display: block; font-family: "Cairo", sans-serif; font-size: 26px; font-weight: 800; color: #fff; line-height: 1.2; }
+      .stat span { font-size: 13.5px; color: #cfe4d8; }
+      .hero-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+      .hero-nav a {
+        color: #fff; text-decoration: none; font-weight: 700; font-size: 15px;
+        border: 1.5px solid rgba(255,255,255,.4); border-radius: 10px; padding: 8px 18px;
+        display: inline-flex; align-items: center; min-height: 40px;
+      }
+      .hero-nav a:hover { background: rgba(255,255,255,.12); }
+      /* روابط الفتح بلون مختلف تمامًا عن روابط الشرح والتنقل */
+      .hero-nav a.open-link {
+        background: #f59e0b; border-color: #f59e0b; color: #2a1802;
+        box-shadow: 0 4px 14px rgba(245,158,11,.35);
+      }
+      .hero-nav a.open-link:hover { background: #fbbf24; border-color: #fbbf24; }
+      .cta-link {
+        display: inline-flex; align-items: center; gap: 9px; margin-top: 16px;
+        background: #f59e0b; color: #2a1802; text-decoration: none; font-weight: 800; font-size: 15.5px;
+        border: 2px solid #d97706; border-radius: 11px; padding: 10px 22px; min-height: 44px;
+        box-shadow: 0 6px 18px rgba(217,119,6,.28);
+      }
+      .cta-link:hover { background: #fbbf24; filter: none; }
+      .cta-link svg { width: 18px; height: 18px; flex: none; }
+      .inline-link { direction: ltr; unicode-bidi: embed; word-break: break-all; }
+      a.open-inline {
+        color: #b45309; font-weight: 700; text-decoration: underline;
+        text-decoration-color: #f59e0b; text-decoration-thickness: 2px; text-underline-offset: 3px;
+        background: #fef3c7; border-radius: 6px; padding: 1px 6px;
+      }
+      @media (prefers-color-scheme: dark) {
+        a.open-inline { color: #fbbf24; background: #451a03; text-decoration-color: #f59e0b; }
+      }
+
+      /* ---------- Brand / logo ---------- */
+      .logo-mark { display: block; flex: none; }
+      .brand-lockup { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
+      .brand-lockup .logo-mark { width: 84px; height: 84px; filter: drop-shadow(0 8px 20px rgba(0,0,0,.35)); }
+      .brand-word { line-height: 1.2; }
+      .brand-word .ar { display: block; font-family: "Cairo", sans-serif; font-size: clamp(30px, 4.6vw, 40px); font-weight: 900; color: #fff; }
+      .brand-word .ar em { font-style: normal; color: #f2b63d; }
+      .brand-word .en { display: block; font-size: 13px; font-weight: 700; letter-spacing: .34em; color: #f2b63d; direction: ltr; text-align: right; margin-top: 3px; }
+      .brand-word .tag { display: block; font-size: 14px; color: #cfe4d8; margin-top: 4px; }
+      @media (max-width: 480px) { .brand-lockup .logo-mark { width: 66px; height: 66px; } }
+
+      .logo-stage {
+        background: var(--brand-deep); color: #eef7f1; border-radius: 20px; box-shadow: var(--shadow);
+        padding: 36px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px;
+      }
+      @media (prefers-color-scheme: dark) { .logo-stage { background: #0e2a20; } }
+      .logo-stage .logo-mark { width: 188px; height: 188px; filter: drop-shadow(0 14px 30px rgba(0,0,0,.4)); }
+      .logo-stage .big-ar { font-family: "Cairo", sans-serif; font-size: 34px; font-weight: 900; color: #fff; line-height: 1.25; margin-top: 10px; }
+      .logo-stage .big-ar em { font-style: normal; color: #f2b63d; }
+      .logo-stage .big-en { font-size: 13px; font-weight: 700; letter-spacing: .34em; color: #f2b63d; direction: ltr; }
+      .logo-stage p { color: #cfe4d8; font-size: 15px; max-width: 30em; }
+      .lockup-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+      @media (max-width: 620px) { .lockup-tiles { grid-template-columns: 1fr; } }
+      .lockup-tile { border-radius: 16px; padding: 20px; display: flex; align-items: center; gap: 14px; border: 1px solid var(--line); }
+      .lockup-tile .logo-mark { width: 58px; height: 58px; }
+      .lockup-tile .lw { line-height: 1.25; }
+      .lockup-tile .lw b { display: block; font-family: "Cairo", sans-serif; font-size: 21px; font-weight: 900; }
+      .lockup-tile .lw span { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .28em; direction: ltr; text-align: right; }
+      .lockup-tile.on-dark { background: #0e2a20; color: #fff; border-color: #0e2a20; }
+      .lockup-tile.on-dark .lw span { color: #f2b63d; }
+      .lockup-tile.on-light { background: var(--surface); color: var(--ink); }
+      .lockup-tile.on-light .lw span { color: var(--gold); }
+      .foot-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+      .foot-brand .logo-mark { width: 52px; height: 52px; }
+      .foot-brand .lw { line-height: 1.25; }
+      .foot-brand .lw span { display: block; font-size: 11px; font-weight: 700; letter-spacing: .28em; color: #f2b63d; direction: ltr; text-align: right; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 58px 0 8px; }
+      .sec-head { max-width: 46em; margin-bottom: 26px; }
+      .sec-head h2 { font-size: clamp(26px, 4vw, 36px); font-weight: 800; }
+      .sec-head p { color: var(--ink-soft); margin-top: 8px; font-size: 17px; }
+      .product-tag {
+        display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px;
+        color: var(--brand); background: var(--brand-soft); border-radius: 999px; padding: 4px 14px; margin-bottom: 12px;
+      }
+      .product-tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--brand); }
+
+      .grid { display: grid; gap: 16px; }
+      .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+      .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+      @media (max-width: 900px) { .grid.cols-3 { grid-template-columns: 1fr 1fr; } }
+      @media (max-width: 620px) { .grid.cols-3, .grid.cols-2 { grid-template-columns: 1fr; } }
+
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+        padding: 22px; box-shadow: var(--shadow);
+      }
+      .card h3 { font-size: 19px; font-weight: 800; margin-bottom: 6px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+      .card p { color: var(--ink-soft); font-size: 15.5px; }
+      .card .ic {
+        width: 44px; height: 44px; border-radius: 12px; flex: none;
+        background: var(--brand-soft); color: var(--brand);
+        display: inline-flex; align-items: center; justify-content: center; margin-bottom: 12px;
+      }
+      .card .ic svg { width: 24px; height: 24px; }
+      .badge-new {
+        background: var(--gold); color: #221a05; font-family: "IBM Plex Sans Arabic", sans-serif;
+        font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 10px; line-height: 1.6;
+      }
+      .card.is-new { border-color: var(--gold); background: linear-gradient(var(--surface), var(--surface)) padding-box; }
+      .card.is-new .ic { background: var(--gold-soft); color: var(--gold); }
+
+      .split { display: grid; grid-template-columns: 1.05fr .95fr; gap: 22px; align-items: start; }
+      @media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
+
+      /* ---------- Demo: Dameer ---------- */
+      .demo {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+        box-shadow: var(--shadow); overflow: hidden;
+      }
+      .demo-head {
+        background: var(--surface-2); padding: 16px 22px; display: flex; flex-wrap: wrap;
+        gap: 10px; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line);
+      }
+      .demo-head b { font-family: "Cairo", sans-serif; font-size: 17px; }
+      .demo-body { padding: 22px; }
+      .student-line { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+      .student-line .pill {
+        background: var(--brand-soft); color: var(--brand-deep); border-radius: 999px;
+        padding: 3px 13px; font-size: 13.5px; font-weight: 700;
+      }
+      .q-text { font-size: 19px; font-weight: 700; font-family: "Cairo", sans-serif; margin-bottom: 14px; }
+      .choices { display: grid; gap: 9px; }
+      .choice {
+        border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 16px;
+        display: flex; gap: 10px; align-items: center; font-weight: 600; background: var(--surface);
+      }
+      .choice .letter {
+        width: 28px; height: 28px; border-radius: 8px; background: var(--surface-2);
+        display: inline-flex; align-items: center; justify-content: center; font-size: 14px; flex: none;
+      }
+      .choice.correct { border-color: var(--brand); background: var(--brand-soft); }
+      .choice.correct .letter { background: var(--brand); color: #fff; }
+      .btn {
+        font-family: inherit; font-weight: 700; font-size: 15.5px; cursor: pointer;
+        border-radius: 11px; padding: 9px 22px; border: none; min-height: 44px;
+        background: var(--brand); color: #fff;
+      }
+      .btn:hover { filter: brightness(1.08); }
+      .btn.ghost { background: transparent; color: var(--brand); border: 1.5px solid var(--brand); }
+      .demo-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+      .demo-note { margin-top: 14px; font-size: 14px; color: var(--ink-soft); }
+
+      /* similarity bars */
+      .sim-row { display: grid; grid-template-columns: 118px 1fr 52px; gap: 12px; align-items: center; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 14.5px; }
+      .sim-row:last-child { border-bottom: none; }
+      .bar { height: 12px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+      .bar i { display: block; height: 100%; border-radius: 999px; background: var(--brand); transition: width .8s ease; }
+      .bar i.warn { background: var(--gold); }
+      .bar i.risk { background: var(--danger); }
+      .sim-val { font-weight: 700; text-align: left; font-variant-numeric: tabular-nums; }
+
+      /* ---------- Phone mock: Chatly ---------- */
+      .phone {
+        width: min(320px, 100%); margin: 0 auto; background: var(--surface);
+        border: 2px solid var(--line); border-radius: 34px; padding: 12px;
+        box-shadow: var(--shadow);
+      }
+      .phone-screen { background: var(--bg); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; height: 460px; }
+      .chat-head { background: var(--brand-deep); color: #fff; padding: 12px 16px; display: flex; align-items: center; gap: 10px; }
+      @media (prefers-color-scheme: dark) { .chat-head { background: #0e2a20; } }
+      .avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--gold); color: #221a05; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; font-family: "Cairo", sans-serif; flex: none; }
+      .chat-head b { font-size: 15.5px; display: block; line-height: 1.3; }
+      .chat-head span { font-size: 12px; color: #bfe0d0; }
+      .chat-body { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 8px; overflow: hidden; }
+      .msg { max-width: 82%; padding: 8px 13px; border-radius: 16px; font-size: 14px; line-height: 1.6; animation: pop .3s ease; }
+      .msg.in { background: var(--surface); border: 1px solid var(--line); align-self: flex-start; border-start-start-radius: 4px; }
+      .msg.out { background: var(--brand); color: #fff; align-self: flex-end; border-start-end-radius: 4px; }
+      .msg .meta { display: block; font-size: 11px; opacity: .75; margin-top: 2px; }
+      .msg.voice { display: flex; align-items: center; gap: 10px; }
+      .voice-bars { display: inline-flex; gap: 2.5px; align-items: center; }
+      .voice-bars i { width: 3px; background: currentColor; border-radius: 2px; opacity: .8; }
+      @keyframes pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      .chat-input { display: flex; gap: 8px; padding: 10px; border-top: 1px solid var(--line); background: var(--surface); }
+      .chat-input .fake {
+        flex: 1; border: 1.5px solid var(--line); border-radius: 999px; padding: 7px 14px;
+        color: var(--ink-soft); font-size: 13.5px; background: var(--bg);
+      }
+      .chat-input .send {
+        width: 40px; height: 40px; border-radius: 50%; border: none; background: var(--brand); color: #fff;
+        display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex: none;
+      }
+      .quick { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 14px; }
+      .quick button {
+        font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer;
+        border: 1.5px solid var(--brand); color: var(--brand); background: transparent;
+        border-radius: 999px; padding: 6px 14px; min-height: 38px;
+      }
+      .quick button:hover { background: var(--brand-soft); }
+
+      /* ---------- Quran ---------- */
+      .ayah {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+        padding: 28px; text-align: center;
+      }
+      .ayah .quran-text { font-size: clamp(21px, 3.4vw, 27px); line-height: 2.1; font-weight: 600; }
+      .ayah .ref { color: var(--ink-soft); font-size: 14px; margin-top: 10px; }
+      .wird { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; }
+      .ring-wrap { display: flex; align-items: center; gap: 16px; }
+      .ring-num { font-family: "Cairo", sans-serif; font-size: 24px; font-weight: 800; }
+      .ring-sub { color: var(--ink-soft); font-size: 13.5px; }
+
+      /* ---------- New features summary ---------- */
+      .new-strip { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 20px; padding: 26px; }
+      .new-strip h2 { font-size: clamp(23px, 3.6vw, 30px); font-weight: 800; margin-bottom: 6px; }
+      .new-strip > p { color: var(--ink-soft); max-width: 46em; }
+      .new-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 18px; }
+      @media (max-width: 900px) { .new-list { grid-template-columns: 1fr; } }
+      .new-item { background: var(--surface); border-radius: 14px; padding: 16px 18px; border: 1px solid var(--line); }
+      .new-item b { display: block; font-family: "Cairo", sans-serif; font-size: 16.5px; margin-bottom: 6px; }
+      .new-item ul { margin: 0; padding-inline-start: 18px; color: var(--ink-soft); font-size: 14.5px; }
+      .new-item li { margin: 3px 0; }
+
+      /* ---------- Delivery ---------- */
+      .check-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+      .check-list li {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        padding: 14px 18px; display: flex; gap: 12px; align-items: flex-start; font-weight: 600;
+      }
+      .check-list .tick {
+        width: 26px; height: 26px; border-radius: 50%; background: var(--brand); color: #fff; flex: none;
+        display: inline-flex; align-items: center; justify-content: center; margin-top: 2px;
+      }
+      .check-list small { display: block; color: var(--ink-soft); font-weight: 400; font-size: 14px; }
+
+      footer { margin-top: 64px; background: var(--brand-deep); color: #cfe4d8; padding: 34px 0 40px; }
+      @media (prefers-color-scheme: dark) { footer { background: #0e2a20; } }
+      footer b { color: #fff; font-family: "Cairo", sans-serif; font-size: 19px; }
+      footer p { font-size: 14.5px; margin-top: 6px; max-width: 44em; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .msg { animation: none; }
+        .bar i { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- شعار نبراس: تعريف واحد يُعاد استخدامه في كل المواضع -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="nabras-mark" viewBox="0 0 120 120">
+          <path fill="#D99626" d="M60.0 3.0 L77.6 17.5 L100.3 19.7 L102.5 42.4 L117.0 60.0 L102.5 77.6 L100.3 100.3 L77.6 102.5 L60.0 117.0 L42.4 102.5 L19.7 100.3 L17.5 77.6 L3.0 60.0 L17.5 42.4 L19.7 19.7 L42.4 17.5 Z"/>
+          <circle cx="60" cy="60" r="41" fill="#07392A"/>
+          <circle cx="60" cy="60" r="41" fill="none" stroke="#F2B63D" stroke-width="2.5"/>
+          <circle cx="60" cy="60" r="36.5" fill="none" stroke="#F2B63D" stroke-width="1" opacity="0.35"/>
+          <circle cx="60" cy="29" r="3.4" fill="none" stroke="#F2B63D" stroke-width="2.4"/>
+          <path d="M45 40 L75 40 L68.5 33 L51.5 33 Z" fill="#F2B63D"/>
+          <path d="M43.5 40 L76.5 40 L72.5 71 L47.5 71 Z" fill="#0D4A36" stroke="#F2B63D" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M52 40.5 L54.5 70.5 M68 40.5 L65.5 70.5" stroke="#F2B63D" stroke-width="1.4" opacity="0.55"/>
+          <circle cx="60" cy="56" r="13.5" fill="#F2B63D" opacity="0.22"/>
+          <path d="M60 44.5 C65.2 51.5 67.8 55.2 67.8 59.6 A7.8 7.8 0 1 1 52.2 59.6 C52.2 55.2 54.8 51.5 60 44.5 Z" fill="#F59E0B"/>
+          <path d="M60 52.5 C62.8 56.2 64 58.2 64 60.6 A4 4 0 1 1 56 60.6 C56 58.2 57.2 56.2 60 52.5 Z" fill="#FDE68A"/>
+          <path d="M47.5 71 L72.5 71 L68 78.5 L52 78.5 Z" fill="#F2B63D"/>
+          <path d="M60 81 L63.5 85.5 L60 90 L56.5 85.5 Z" fill="#F2B63D"/>
+          <path d="M29 56 L35 56 M85 56 L91 56" stroke="#F2B63D" stroke-width="2.4" stroke-linecap="round"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero">
+      <div class="wrap">
+        <div class="brand-lockup">
+          <svg class="logo-mark" viewBox="0 0 120 120" role="img" aria-label="شعار نبراس تك — فانوس منير"><use href="#nabras-mark"/></svg>
+          <div class="brand-word">
+            <span class="ar">نبراس <em>تك</em></span>
+            <span class="en">NABRAS TECH</span>
+            <span class="tag">نورٌ من التقنية… يهدي لخدمة الناس</span>
+          </div>
+        </div>
+        <div class="hero-top">
+          <span class="chip gold">تسليم الليلة — الاثنين 7 ديسمبر 2026</span>
+        </div>
+        <h1>تطبيقات بتحل مشاكل <span class="accent">حقيقية</span> للناس — بجودة تليق بيهم</h1>
+        <p class="lede">نبراس تك شركة برمجيات بتبني منتجات بسيطة وعالية الجودة في تلات مسارات: التعليم، والتواصل، وخدمة القرآن الكريم. في النسخة دي ضفنا مميزات قوية جديدة لكل منتج، جاهزة للعرض والتسليم.</p>
+        <div class="hero-stats">
+          <div class="stat"><b>3</b><span>منتجات جاهزة للعرض</span></div>
+          <div class="stat"><b>10</b><span>مميزات جديدة في النسخة دي</span></div>
+          <div class="stat"><b>موبايل + ويب</b><span>منصات مدعومة</span></div>
+        </div>
+        <nav class="hero-nav" aria-label="المنتجات">
+          <a href="#dameer">ضمير — الامتحانات</a>
+          <a class="open-link" href="https://dameer-web.onrender.com" target="_blank" rel="noopener noreferrer">افتح ضمير ↗</a>
+          <a href="#chatly">Chatly — المحادثة</a>
+          <a class="open-link" href="https://chatly-server-wmkz.onrender.com/" target="_blank" rel="noopener noreferrer">افتح Chatly ↗</a>
+          <a href="#quran">روضة القرآن</a>
+          <a class="open-link" href="https://ahmed111best.github.io/alrawda-religious---website/" target="_blank" rel="noopener noreferrer">افتح روضة القرآن ↗</a>
+          <a href="#delivery">قائمة التسليم</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================= LOGO / IDENTITY ================= -->
+    <section id="identity" style="padding-top:44px">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="product-tag"><span class="dot"></span>هوية نبراس</span>
+          <h2>شعارنا: النبراس… المصباح الذي يُهتدى بنوره</h2>
+          <p>«النبراس» في العربية هو المصباح المنير والسِّراج الذي يستضيء به الناس في الظلام. عشان كده شعارنا فانوس مضيء في قلب نجمة مشعّة: تقنية دورها تهدي وتنفع، مش تزحم وتشتّت.</p>
+        </div>
+
+        <div class="split">
+          <div class="logo-stage">
+            <svg class="logo-mark" viewBox="0 0 120 120" role="img" aria-label="شعار نبراس تك بحجم كبير"><use href="#nabras-mark"/></svg>
+            <div class="big-ar">نبراس <em>تك</em></div>
+            <div class="big-en">NABRAS TECH</div>
+            <p>فانوس ذهبي مشعّ، قلبه لهب نورٍ حيّ — علامة ثابتة على كل منتجاتنا: ضمير، وChatly، وروضة القرآن.</p>
+          </div>
+
+          <div>
+            <div class="grid" style="gap:14px">
+              <div class="card">
+                <h3>الفانوس — أصل الاسم</h3>
+                <p>جسم الشعار فانوس تقليدي بتاج وقاعدة وحلقة تعليق، لأنه الترجمة البصرية المباشرة لكلمة «نبراس»: مصباحٌ منير يحمله الناس ليروا طريقهم.</p>
+              </div>
+              <div class="card">
+                <h3>اللهب والنجمة المشعّة — نور التقنية</h3>
+                <p>في قلب الفانوس لهب ذهبي لا ينطفئ، وخلفه نجمة ثمانية تنشر الضوء في كل اتجاه — زي ما بتنتشر منتجاتنا بين التعليم والتواصل وخدمة القرآن.</p>
+              </div>
+              <div class="card">
+                <h3>الأخضر العميق والذهبي — ثقة وقيمة</h3>
+                <p>الأخضر العميق لون الثبات والنمو الهادئ، والذهبي لون النور والقيمة الحقيقية. نفس ألوان الشعار هي ألوان الموقع ومنتجاتنا كلها.</p>
+              </div>
+            </div>
+            <div class="lockup-tiles">
+              <div class="lockup-tile on-dark">
+                <svg class="logo-mark" viewBox="0 0 120 120" aria-hidden="true"><use href="#nabras-mark"/></svg>
+                <div class="lw"><b>نبراس تك</b><span>NABRAS TECH</span></div>
+              </div>
+              <div class="lockup-tile on-light">
+                <svg class="logo-mark" viewBox="0 0 120 120" aria-hidden="true"><use href="#nabras-mark"/></svg>
+                <div class="lw"><b>نبراس تك</b><span>NABRAS TECH</span></div>
+              </div>
+            </div>
+            <p style="margin-top:12px; font-size:14px; color:var(--ink-soft)">الشعار بيشتغل بنفس الوضوح على الخلفيات الغامقة والفاتحة، وبأي حجم — من أيقونة التطبيق الصغيرة لحد واجهة العرض الكبيرة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAMEER ================= -->
+    <section id="dameer">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="product-tag"><span class="dot"></span>المسار الأول · التعليم</span>
+          <h2>ضمير — امتحانات أونلاين بتمنع الغش من غير كاميرا مراقبة</h2>
+          <p>الفكرة ببساطة: الامتحان نفسه بيتغيّر لكل طالب. نفس الفكرة التعليمية، لكن الأسئلة والأرقام وترتيب الاختيارات مختلفة من طالب للتاني — فالغش بيبقى بلا فايدة من الأساس، من غير ما نراقب حد بكاميرا.</p>
+          <a class="cta-link" href="https://dameer-web.onrender.com" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+            افتح ضمير على الويب الآن
+          </a>
+        </div>
+
+        <div class="split">
+          <div class="demo" aria-label="عرض تفاعلي: امتحان مختلف لكل طالب">
+            <div class="demo-head">
+              <b>جرّب بنفسك: نفس السؤال، طالبين مختلفين</b>
+              <span class="badge-new">عرض حي</span>
+            </div>
+            <div class="demo-body">
+              <div class="student-line">
+                <span class="pill" id="studentName">الطالب: أحمد سامي</span>
+                <span class="pill" id="studentCode">كود النسخة: D-1042</span>
+              </div>
+              <p class="q-text" id="qText"></p>
+              <div class="choices" id="choices"></div>
+              <div class="demo-actions">
+                <button class="btn" id="nextStudent" type="button">اعرض نسخة طالب تاني</button>
+                <button class="btn ghost" id="revealBtn" type="button">إظهار الإجابة الصحيحة</button>
+              </div>
+              <p class="demo-note">كل ضغطة بتولّد نسخة جديدة: أرقام مختلفة وترتيب اختيارات مختلف، والإجابة الصحيحة بتتحرك مع الترتيب. ده اللي بيستلمه كل طالب فعليًا داخل ضمير.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>تقرير تشابه الإجابات</h3>
+            <p style="margin-bottom:10px">بعد الامتحان، المدرس بيستلم تقرير بيقارن إجابات الطلاب ببعضها وبيبرز أي تشابه غير طبيعي — خصوصًا في الأخطاء المتطابقة.</p>
+            <div id="simReport">
+              <div class="sim-row"><span>أحمد × كريم</span><div class="bar"><i data-w="18"></i></div><span class="sim-val">18%</span></div>
+              <div class="sim-row"><span>منى × سارة</span><div class="bar"><i data-w="24"></i></div><span class="sim-val">24%</span></div>
+              <div class="sim-row"><span>يوسف × عمر</span><div class="bar"><i class="warn" data-w="57"></i></div><span class="sim-val">57%</span></div>
+              <div class="sim-row"><span>خالد × طارق</span><div class="bar"><i class="risk" data-w="86"></i></div><span class="sim-val">86%</span></div>
+            </div>
+            <p style="margin-top:10px; font-size:14px">التشابه العالي بيتلوّن تلقائيًا عشان عين المدرس تروح له على طول، مع تفاصيل السؤال بسؤال عند الضغط على أي زوج.</p>
+          </div>
+        </div>
+
+        <div class="grid cols-3" style="margin-top:20px">
+          <div class="card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></span>
+            <h3>صفوف وأكواد دخول</h3>
+            <p>المدرس بيعمل الصف ويولّد كود دخول خاص بيه، والطلاب بيدخلوا بالكود بس — من غير حسابات معقدة أو إعداد طويل.</p>
+          </div>
+          <div class="card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+            <h3>قوالب أسئلة جاهزة</h3>
+            <p>بناء الامتحان من قوالب جاهزة: أسئلة أرقام، واختيار من متعدد، وأسئلة نصية — والمدرس يركّز على المحتوى مش على التنسيق.</p>
+          </div>
+          <div class="card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+            <h3>تطبيق تدريب للطالب</h3>
+            <p>الطالب بيتدرب قبل الامتحان بنفس شكل الأسئلة ونفس طريقة التفكير، فبيوصل يوم الامتحان وهو متعوّد على النظام.</p>
+          </div>
+          <div class="card is-new">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+            <h3>بنك أسئلة ذكي <span class="badge-new">جديد</span></h3>
+            <p>المدرس بيكتب فكرة السؤال مرة واحدة بمتغيرات، وضمير بيولّد منها عشرات الصور المختلفة تلقائيًا — بنك أسئلة بيكبر لوحده مع كل امتحان.</p>
+          </div>
+          <div class="card is-new">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+            <h3>تصحيح فوري ونتيجة لحظية <span class="badge-new">جديد</span></h3>
+            <p>أسئلة الأرقام والاختيار من متعدد بتتصحح تلقائيًا لحظة التسليم، والطالب بيشوف نتيجته فورًا، والمدرس بيشوف لوحة النتائج بتتحدث قدامه مباشرة.</p>
+          </div>
+          <div class="card is-new">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></span>
+            <h3>تحليل أداء لكل مهارة <span class="badge-new">جديد</span></h3>
+            <p>التقرير مش درجة وبس: بيبيّن كل طالب واقف فين في كل مهارة ودرس، وأي سؤال وقع فيه أغلب الصف — عشان المدرس يعرف يراجع إيه بالظبط.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHATLY ================= -->
+    <section id="chatly">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="product-tag"><span class="dot"></span>المسار الثاني · التواصل</span>
+          <h2>Chatly — محادثة سريعة وخفيفة، على الموبايل والويب</h2>
+          <p>تطبيق محادثة بنسختين — موبايل وويب — بيكبر ويتطوّر باستمرار. الرسالة اللي بتكتبها على الموبايل بتلاقيها على الويب في نفس اللحظة، والمحادثات بتتزامن بين أجهزتك كلها.</p>
+          <a class="cta-link" href="https://chatly-server-wmkz.onrender.com/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+            افتح Chatly على الويب الآن
+          </a>
+        </div>
+
+        <div class="split">
+          <div>
+            <div class="phone" aria-label="نموذج محادثة داخل Chatly">
+              <div class="phone-screen">
+                <div class="chat-head">
+                  <span class="avatar">س</span>
+                  <div><b>سارة — فريق الشغل</b><span id="chatStatus">متصلة الآن</span></div>
+                </div>
+                <div class="chat-body" id="chatBody">
+                  <div class="msg in">أهلًا! شوفت النسخة الجديدة من التطبيق؟<span class="meta">9:02 ص</span></div>
+                  <div class="msg out">أيوه، وبقت أسرع بكتير. جرّبت تبعتي ملف؟<span class="meta">9:03 ص ✓✓</span></div>
+                </div>
+                <div class="chat-input">
+                  <span class="fake">اكتب رسالة…</span>
+                  <button class="send" id="sendBtn" type="button" aria-label="إرسال رسالة تجريبية">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4Z"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="quick">
+              <button type="button" data-say="تمام، وصلني الشغل وهبدأ فيه دلوقتي 👍">جرّب: رد سريع</button>
+              <button type="button" data-say="هبعتلك الملف حالًا">جرّب: وعد بملف</button>
+              <button type="button" data-voice="1">جرّب: رسالة صوتية</button>
+            </div>
+          </div>
+
+          <div class="grid cols-2">
+            <div class="card">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></svg></span>
+              <h3>موبايل وويب معًا</h3>
+              <p>نسخة موبايل ونسخة ويب بنفس الحساب، ومزامنة فورية بين الأجهزة — تبدأ المحادثة هنا وتكمّلها هناك.</p>
+            </div>
+            <div class="card">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
+              <h3>سرعة وخفة</h3>
+              <p>فتح فوري ورسائل بتوصل في لحظتها، حتى على اتصال ضعيف — الرسالة بتتخزن وتتبعت أول ما النت يرجع.</p>
+            </div>
+            <div class="card is-new">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span>
+              <h3>مكالمات صوت وڤيديو <span class="badge-new">جديد</span></h3>
+              <p>مكالمات فردية وجماعية بجودة واضحة من نفس التطبيق، من غير ما تتنقل لتطبيق تاني — صوت بس لو النت ضعيف، وڤيديو لو متاح.</p>
+            </div>
+            <div class="card is-new">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+              <h3>مجموعات وقنوات <span class="badge-new">جديد</span></h3>
+              <p>مجموعات للعيلة والشغل والدراسة بأدوار للمشرفين، وقنوات بث من اتجاه واحد للإعلانات والمحتوى — كل مجتمع وله مكانه.</p>
+            </div>
+            <div class="card is-new">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg></span>
+              <h3>خصوصية أقوى <span class="badge-new">جديد</span></h3>
+              <p>رسائل ذاتية الاختفاء بعد وقت تختاره، وقفل التطبيق ببصمة أو رقم سري، وإخفاء «آخر ظهور» والصور عن من تختار.</p>
+            </div>
+            <div class="card is-new">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></svg></span>
+              <h3>ملفات وصور بلا ضغط <span class="badge-new">جديد</span></h3>
+              <p>إرسال الصور بجودتها الأصلية والملفات الكبيرة بأنواعها، مع بحث سريع جوه المحادثة يوصل لأي ملف أو رابط قديم في ثواني.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= QURAN ================= -->
+    <section id="quran">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="product-tag"><span class="dot"></span>المسار الثالث · القرآن الكريم</span>
+          <h2>روضة القرآن — للقراءة والتدبر، بهدوء ومن غير تشتيت</h2>
+          <p>تطبيق قرآن كريم مصمم للقراءة اليومية والتدبر: مصحف واضح، وتلاوة صوتية، وأدوات بتساعدك تثبت على وردك وتحفظ وتراجع — من غير إعلانات ولا زحمة.</p>
+          <a class="cta-link" href="https://ahmed111best.github.io/alrawda-religious---website/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+            افتح روضة القرآن على الويب الآن
+          </a>
+        </div>
+
+        <div class="ayah">
+          <p class="quran-text">﴿كِتَابٌ أَنزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِّيَدَّبَّرُوا آيَاتِهِ وَلِيَتَذَكَّرَ أُولُو الْأَلْبَابِ﴾</p>
+          <p class="ref">سورة ص — الآية 29 · آية التدبر لهذا الأسبوع داخل التطبيق</p>
+        </div>
+
+        <div class="grid cols-3" style="margin-top:20px">
+          <div class="card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+            <h3>مصحف واضح ومريح</h3>
+            <p>نص المصحف بخط واضح، مع تكبير الخط ووضع ليلي مريح للعين، وحفظ تلقائي لآخر موضع وصلت له.</p>
+          </div>
+          <div class="card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a9 9 0 0 1 0 14"/></svg></span>
+            <h3>تلاوة صوتية</h3>
+            <p>استماع للتلاوة آية بآية أو للسورة كاملة، مع إمكانية التحميل للاستماع من غير اتصال.</p>
+          </div>
+          <div class="card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+            <h3>بحث سريع في الآيات</h3>
+            <p>دوّر بكلمة أو جزء من آية ووصل لها فورًا، مع الانتقال لموضعها في المصحف وحفظها في المفضلة.</p>
+          </div>
+          <div class="card is-new">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2.5l4 4-4 4"/><path d="M3 11.5v-1a4 4 0 0 1 4-4h14M7 22.5l-4-4 4-4"/><path d="M21 13.5v1a4 4 0 0 1-4 4H3"/></svg></span>
+            <h3>نظام حفظ ومراجعة ذكي <span class="badge-new">جديد</span></h3>
+            <p>خطط حفظ بمواعيد مراجعة متباعدة بتتظبط على أدائك: اللي بتغلط فيه بيرجعلك أكتر، واللي أتقنته بيتباعد — عشان الحفظ يثبت فعلًا.</p>
+          </div>
+          <div class="card is-new">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.7C6 16.6 3 13.2 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 3.9-3 7.3-9 11.4z"/></svg></span>
+            <h3>تدبر يومي <span class="badge-new">جديد</span></h3>
+            <p>آية كل يوم مع وقفة تدبر قصيرة وسؤال للتفكر، ومساحة تكتب فيها خواطرك وترجع لها — التدبر بيبقى عادة يومية مش صدفة.</p>
+          </div>
+          <div class="card is-new">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 20a2 2 0 0 1-3.4 0"/></svg></span>
+            <h3>ورد يومي وتنبيهات لطيفة <span class="badge-new">جديد</span></h3>
+            <p>حدّد وردك اليومي وعدد الصفحات، والتطبيق يفتكرك في الوقت اللي تختاره ويتابع تقدمك — من غير إلحاح ولا إزعاج.</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:20px">
+          <div class="wird">
+            <div class="ring-wrap">
+              <svg width="86" height="86" viewBox="0 0 86 86" aria-hidden="true">
+                <circle cx="43" cy="43" r="36" fill="none" stroke="var(--surface-2)" stroke-width="9"/>
+                <circle id="wirdRing" cx="43" cy="43" r="36" fill="none" stroke="var(--brand)" stroke-width="9" stroke-linecap="round"
+                  stroke-dasharray="226.2" stroke-dashoffset="158.3" transform="rotate(-90 43 43)" style="transition: stroke-dashoffset .6s ease"/>
+              </svg>
+              <div>
+                <div class="ring-num"><span id="wirdPages">3</span> من 10 صفحات</div>
+                <div class="ring-sub">ورد اليوم — سورة الكهف · الهدف يكتمل بـ10 صفحات</div>
+              </div>
+            </div>
+            <button class="btn" id="wirdBtn" type="button">قرأت صفحة +</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT'S NEW ================= -->
+    <section>
+      <div class="wrap">
+        <div class="new-strip">
+          <h2>إيه الجديد في نسخة التسليم دي؟</h2>
+          <p>عشر مميزات قوية اتضافت للمنتجات الثلاثة في النسخة دي — دي خلاصتها في مكان واحد:</p>
+          <div class="new-list">
+            <div class="new-item">
+              <b>ضمير</b>
+              <ul>
+                <li>بنك أسئلة ذكي بيولّد صورًا متعددة من فكرة السؤال الواحدة</li>
+                <li>تصحيح فوري ونتيجة لحظية للطالب ولوحة نتائج حية للمدرس</li>
+                <li>تحليل أداء لكل مهارة ودرس، مش درجة إجمالية بس</li>
+              </ul>
+            </div>
+            <div class="new-item">
+              <b>Chatly</b>
+              <ul>
+                <li>مكالمات صوت وڤيديو فردية وجماعية</li>
+                <li>مجموعات وقنوات بأدوار للمشرفين</li>
+                <li>رسائل ذاتية الاختفاء وقفل التطبيق ببصمة</li>
+                <li>ملفات وصور بجودتها الأصلية من غير ضغط</li>
+              </ul>
+            </div>
+            <div class="new-item">
+              <b>روضة القرآن</b>
+              <ul>
+                <li>نظام حفظ ومراجعة ذكي بمواعيد متباعدة حسب أدائك</li>
+                <li>تدبر يومي بآية ووقفة وسؤال للتفكر</li>
+                <li>ورد يومي بتنبيهات لطيفة ومتابعة للتقدم</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DELIVERY ================= -->
+    <section id="delivery" style="padding-bottom:20px">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>قائمة التسليم — الليلة</h2>
+          <p>حالة المنتجات الثلاثة كما هي في نسخة العرض دي، جاهزة للمراجعة والتسليم.</p>
+        </div>
+        <ul class="check-list">
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>ضمير — منصة الامتحانات كاملة<small>صفوف وأكواد دخول، قوالب أسئلة، نسخة مختلفة لكل طالب، تقرير تشابه، وتطبيق تدريب للطالب — بالإضافة لبنك الأسئلة الذكي والتصحيح الفوري وتحليل الأداء. المنصة شغالة الآن: <a class="inline-link open-inline" href="https://dameer-web.onrender.com" target="_blank" rel="noopener noreferrer">dameer-web.onrender.com</a></small></span></li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Chatly — نسختا الموبايل والويب<small>محادثات متزامنة بين الأجهزة، مكالمات صوت وڤيديو، مجموعات وقنوات، وخصوصية أقوى — والتطوير مستمر بعد التسليم. نسخة الويب شغالة الآن: <a class="inline-link open-inline" href="https://chatly-server-wmkz.onrender.com/" target="_blank" rel="noopener noreferrer">chatly-server-wmkz.onrender.com</a></small></span></li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>روضة القرآن — القراءة والتدبر والحفظ<small>مصحف واضح، تلاوة صوتية، بحث في الآيات، نظام حفظ ومراجعة ذكي، تدبر يومي، وورد بتنبيهات. الموقع شغال الآن: <a class="inline-link open-inline" href="https://ahmed111best.github.io/alrawda-religious---website/" target="_blank" rel="noopener noreferrer">ahmed111best.github.io/alrawda-religious---website</a></small></span></li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>صفحة العرض دي نفسها<small>ملخص واحد بيجمع المنتجات الثلاثة ومميزاتها الجديدة، جاهز للمشاركة مع أي حد عايز يشوف الشغل.</small></span></li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>شعار وهوية نبراس تك<small>شعار جديد مستوحى من معنى «نبراس» — المصباح المنير: فانوس ذهبي مشعّ بألوان الشركة، ظاهر في واجهة الموقع وقسم الهوية وآخر الصفحة، وبيُستخدم أيقونةً للموقع نفسه.</small></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-brand">
+          <svg class="logo-mark" viewBox="0 0 120 120" aria-hidden="true"><use href="#nabras-mark"/></svg>
+          <div class="lw">
+            <b>نبراس تك — Nabras Tech</b>
+            <span>NABRAS TECH</span>
+          </div>
+        </div>
+        <p>هدفنا ثابت من أول يوم: تطبيقات بسيطة، جودتها عالية، وبتنمو بخطوات ثابتة. ضمير للتعليم، وChatly للتواصل، وروضة القرآن لخدمة كتاب الله.</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* ---------- Dameer: a different exam per student ---------- */
+        var names = ["أحمد سامي", "منى خالد", "يوسف عمر", "سارة محمود", "كريم وليد", "نور الهدى حسن", "عمر فاروق", "ليلى إبراهيم"];
+        var nameIdx = 0;
+        var revealed = false;
+
+        function randInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
+        function shuffle(arr) {
+          var a = arr.slice();
+          for (var i = a.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var t = a[i]; a[i] = a[j]; a[j] = t;
+          }
+          return a;
+        }
+        function toAr(n) {
+          return String(n).replace(/\d/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[d]; });
+        }
+
+        var current = null;
+        function genQuestion() {
+          var kind = randInt(0, 2);
+          var q, correct, distract = [];
+          if (kind === 0) { /* جمع */
+            var a = randInt(12, 89), b = randInt(15, 96);
+            correct = a + b;
+            q = "ما ناتج: " + toAr(a) + " + " + toAr(b) + " ؟";
+            distract = [correct + randInt(2, 9), correct - randInt(2, 9), correct + 10];
+          } else if (kind === 1) { /* ضرب */
+            var c = randInt(3, 12), d = randInt(4, 15);
+            correct = c * d;
+            q = "ما ناتج: " + toAr(c) + " × " + toAr(d) + " ؟";
+            distract = [correct + c, correct - d, correct + 10];
+          } else { /* طرح */
+            var e = randInt(50, 140), f = randInt(11, 48);
+            correct = e - f;
+            q = "ما ناتج: " + toAr(e) + " − " + toAr(f) + " ؟";
+            distract = [correct + randInt(2, 8), correct - randInt(2, 8), correct + 10];
+          }
+          var seen = {}, opts = [correct];
+          distract.forEach(function (v) { if (v !== correct && !seen[v]) { seen[v] = 1; opts.push(v); } });
+          while (opts.length < 4) { var extra = correct + randInt(11, 25); if (opts.indexOf(extra) === -1) opts.push(extra); }
+          return { text: q, correct: correct, options: shuffle(opts) };
+        }
+
+        var letters = ["أ", "ب", "ج", "د"];
+        var qText = document.getElementById("qText");
+        var choicesEl = document.getElementById("choices");
+        var nameEl = document.getElementById("studentName");
+        var codeEl = document.getElementById("studentCode");
+        var revealBtn = document.getElementById("revealBtn");
+
+        function render() {
+          nameEl.textContent = "الطالب: " + names[nameIdx % names.length];
+          codeEl.textContent = "كود النسخة: D-" + (1000 + randInt(0, 8999));
+          qText.textContent = current.text;
+          choicesEl.innerHTML = "";
+          current.options.forEach(function (opt, i) {
+            var div = document.createElement("div");
+            div.className = "choice" + (revealed && opt === current.correct ? " correct" : "");
+            var letter = document.createElement("span");
+            letter.className = "letter"; letter.textContent = letters[i];
+            var val = document.createElement("span");
+            val.textContent = toAr(opt);
+            div.appendChild(letter); div.appendChild(val);
+            choicesEl.appendChild(div);
+          });
+          revealBtn.textContent = revealed ? "إخفاء الإجابة" : "إظهار الإجابة الصحيحة";
+        }
+
+        current = genQuestion();
+        render();
+
+        document.getElementById("nextStudent").addEventListener("click", function () {
+          nameIdx++;
+          revealed = false;
+          current = genQuestion();
+          render();
+        });
+        revealBtn.addEventListener("click", function () {
+          revealed = !revealed;
+          render();
+        });
+
+        /* ---------- Similarity bars animate in ---------- */
+        var bars = document.querySelectorAll("#simReport .bar i");
+        bars.forEach(function (b) { b.style.width = "0%"; });
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) {
+                bars.forEach(function (b) { b.style.width = b.getAttribute("data-w") + "%"; });
+                io.disconnect();
+              }
+            });
+          }, { threshold: 0.3 });
+          io.observe(document.getElementById("simReport"));
+        } else {
+          bars.forEach(function (b) { b.style.width = b.getAttribute("data-w") + "%"; });
+        }
+
+        /* ---------- Chatly demo ---------- */
+        var chatBody = document.getElementById("chatBody");
+        var chatStatus = document.getElementById("chatStatus");
+        var replies = [
+          "وصلت! شكرًا 🙏",
+          "تمام، كده كل حاجة واضحة",
+          "هرد عليك أول ما أخلص وأبعتلك التأكيد",
+          "جميل جدًا، دي الميزة اللي كنت مستنيها"
+        ];
+        var replyIdx = 0;
+
+        function addMsg(text, cls, time) {
+          var div = document.createElement("div");
+          div.className = "msg " + cls;
+          div.textContent = text;
+          var meta = document.createElement("span");
+          meta.className = "meta";
+          meta.textContent = time + (cls === "out" ? " ✓✓" : "");
+          div.appendChild(meta);
+          chatBody.appendChild(div);
+          while (chatBody.children.length > 6) chatBody.removeChild(chatBody.firstChild);
+          return div;
+        }
+        function nowTime() {
+          var d = new Date();
+          var h = d.getHours(), m = d.getMinutes();
+          var suffix = h >= 12 ? "م" : "ص";
+          h = h % 12; if (h === 0) h = 12;
+          return h + ":" + (m < 10 ? "0" : "") + m + " " + suffix;
+        }
+        function incoming(text, delay) {
+          chatStatus.textContent = "يكتب الآن…";
+          setTimeout(function () {
+            chatStatus.textContent = "متصلة الآن";
+            addMsg(text, "in", nowTime());
+          }, delay || 1100);
+        }
+        function sendUser(text) {
+          addMsg(text, "out", nowTime());
+          var r = replies[replyIdx % replies.length];
+          replyIdx++;
+          incoming(r, 1200);
+        }
+
+        document.querySelectorAll(".quick button").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            if (btn.getAttribute("data-voice")) {
+              var div = document.createElement("div");
+              div.className = "msg out voice";
+              var play = document.createElement("span");
+              play.textContent = "▶";
+              var barsEl = document.createElement("span");
+              barsEl.className = "voice-bars";
+              [10, 16, 8, 14, 20, 9, 15, 7, 12, 17].forEach(function (h) {
+                var i = document.createElement("i");
+                i.style.height = h + "px";
+                barsEl.appendChild(i);
+              });
+              var dur = document.createElement("span");
+              dur.textContent = "0:07";
+              div.appendChild(play); div.appendChild(barsEl); div.appendChild(dur);
+              chatBody.appendChild(div);
+              while (chatBody.children.length > 6) chatBody.removeChild(chatBody.firstChild);
+              incoming("سمعتها، تمام جدًا 👌", 1300);
+            } else {
+              sendUser(btn.getAttribute("data-say"));
+            }
+          });
+        });
+        document.getElementById("sendBtn").addEventListener("click", function () {
+          sendUser("تمام، خلصت الجزء بتاعي وهبعته دلوقتي");
+        });
+
+        /* ---------- Quran: daily wird tracker ---------- */
+        var pages = 3, goal = 10;
+        var ring = document.getElementById("wirdRing");
+        var pagesEl = document.getElementById("wirdPages");
+        var wirdBtn = document.getElementById("wirdBtn");
+        var CIRC = 226.2;
+        function renderWird() {
+          pagesEl.textContent = toAr(pages);
+          ring.style.strokeDashoffset = (CIRC * (1 - pages / goal)).toFixed(1);
+          if (pages >= goal) {
+            wirdBtn.textContent = "أكملت ورد اليوم — تقبل الله";
+            wirdBtn.disabled = true;
+            wirdBtn.style.opacity = ".75";
+          }
+        }
+        wirdBtn.addEventListener("click", function () {
+          if (pages < goal) { pages++; renderWird(); }
+        });
+        renderWird();
+      })();
+    </script>
+  </body>
+</html>
